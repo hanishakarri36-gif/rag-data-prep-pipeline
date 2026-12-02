@@ -1,0 +1,10 @@
+{"question": "What is the individual in-network deductible?", "expected_doc": "plan-benefits-2026", "expected_section": "Deductibles"}
+{"question": "How much does a virtual specialist visit cost?", "expected_doc": "plan-benefits-2026", "expected_section": "Telehealth"}
+{"question": "Copay for a generic drug 30 day supply", "expected_doc": "plan-benefits-2026", "expected_section": "Prescription drugs"}
+{"question": "Do premiums count toward the out-of-pocket maximum?", "expected_doc": "plan-benefits-2026", "expected_section": "Out-of-pocket maximum"}
+{"question": "How many days does a provider have to submit a claim?", "expected_doc": "claims-process", "expected_section": "Timely filing"}
+{"question": "How long do I have to file an appeal after a denial?", "expected_doc": "claims-process", "expected_section": "Appeals"}
+{"question": "What are common reasons a claim is denied?", "expected_doc": "claims-process", "expected_section": "Denial reasons"}
+{"question": "Does an MRI need prior authorization?", "expected_doc": "prior-authorization", "expected_section": "Services requiring prior authorization"}
+{"question": "How fast are urgent prior authorization requests decided?", "expected_doc": "prior-authorization", "expected_section": "Turnaround times"}
+{"question": "Can I get retroactive authorization for an emergency admission?", "expected_doc": "prior-authorization", "expected_section": "Retroactive requests"}
